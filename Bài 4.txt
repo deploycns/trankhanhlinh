@@ -1,0 +1,124 @@
+BÁO CÁO CÁ NHÂN
+Sử dụng công cụ hợp tác trực tuyến trong dự án nhóm
+1. Thông tin chung
+	•	Họ và tên: Trần Khánh Linh
+	•	Mã sinh viên: 25041710
+	•	Lớp: QH2025.C3
+	•	Tên dự án: Tìm hiểu tác động của AI trong học tập đại học
+	•	Thời gian thực hiện: 01 tuần
+
+I. Giới thiệu dự án
+Dự án được thực hiện bởi nhóm gồm 5 thành viên với mục tiêu tìm hiểu các ứng dụng của trí tuệ nhân tạo trong môi trường đại học. Trong quá trình thực hiện, nhóm sử dụng các công cụ hợp tác trực tuyến nhằm hỗ trợ phân công công việc, trao đổi thông tin, soạn thảo nội dung và lưu trữ tài liệu.
+Trong dự án này, tôi phụ trách tìm kiếm tài liệu tham khảo, tổng hợp nội dung về lợi ích của AI trong học tập và biên tập báo cáo cuối cùng.
+
+II. Các công cụ hợp tác trực tuyến đã sử dụng
+1. Trello (Quản lý dự án)
+Tôi tham gia tạo tài khoản Trello bằng email cá nhân và cập nhật đầy đủ thông tin hồ sơ gồm tên thật và ảnh đại diện.
+Các nhiệm vụ tôi thực hiện trên Trello:
+	•	Nhận nhiệm vụ từ trưởng nhóm.
+	•	Tạo danh sách công việc cá nhân.
+	•	Cập nhật tiến độ theo từng ngày.
+	•	Đánh dấu hoàn thành các nhiệm vụ đã thực hiện.
+Các cột được sử dụng:
+	•	To Do
+	•	Doing
+	•	Done
+Lợi ích:
+	•	Theo dõi tiến độ công việc dễ dàng.
+	•	Hạn chế quên nhiệm vụ.
+	•	Giúp các thành viên nắm được tình trạng dự án.
+
+2. Google Docs (Soạn thảo cộng tác)
+Nhóm sử dụng Google Docs để cùng xây dựng báo cáo.
+Các đóng góp của tôi:
+	•	Viết phần “Lợi ích của AI trong học tập”.
+	•	Chỉnh sửa lỗi chính tả và định dạng tài liệu.
+	•	Bổ sung nguồn tham khảo.
+Google Docs cho phép lưu lại lịch sử chỉnh sửa nên mọi đóng góp của tôi đều được ghi nhận bằng tài khoản cá nhân.
+Lợi ích:
+	•	Nhiều người có thể làm việc cùng lúc.
+	•	Không cần gửi nhiều phiên bản tài liệu.
+	•	Dễ theo dõi các thay đổi.
+
+3. Google Drive (Lưu trữ và chia sẻ tệp)
+Tôi sử dụng Google Drive để:
+	•	Lưu trữ tài liệu tham khảo.
+	•	Chia sẻ hình ảnh minh họa.
+	•	Tổ chức thư mục theo từng chủ đề.
+Cấu trúc thư mục:
+	•	Tài liệu tham khảo
+	•	Hình ảnh
+	•	Bản nháp
+	•	Báo cáo hoàn chỉnh
+Lợi ích:
+	•	Dễ dàng tìm kiếm tài liệu.
+	•	Tránh thất lạc dữ liệu.
+	•	Đồng bộ trên nhiều thiết bị.
+
+4. Discord (Giao tiếp nhóm)
+Nhóm sử dụng Discord để trao đổi công việc.
+Các hoạt động của tôi:
+	•	Tham gia thảo luận hằng ngày.
+	•	Đặt câu hỏi khi gặp khó khăn.
+	•	Báo cáo tiến độ công việc.
+	•	Góp ý cho nội dung của các thành viên khác.
+Lợi ích:
+	•	Phản hồi nhanh chóng.
+	•	Dễ chia sẻ hình ảnh và tệp tin.
+	•	Hỗ trợ trao đổi theo từng chủ đề.
+
+III. Nhật ký hoạt động cá nhân
+Ngày 1
+	•	Tạo tài khoản Trello.
+	•	Tham gia Google Drive và Discord của nhóm.
+	•	Nhận nhiệm vụ nghiên cứu tài liệu.
+Ngày 2
+	•	Thu thập tài liệu từ các nguồn học thuật.
+	•	Tải tài liệu lên Google Drive.
+	•	Cập nhật tiến độ trên Trello.
+Ngày 3
+	•	Viết nội dung trên Google Docs.
+	•	Trao đổi với các thành viên qua Discord.
+Ngày 4
+	•	Chỉnh sửa và bổ sung nội dung.
+	•	Đánh dấu nhiệm vụ hoàn thành trên Trello.
+Ngày 5
+	•	Tham gia họp nhóm trực tuyến.
+	•	Đóng góp ý kiến hoàn thiện báo cáo.
+Ngày 6
+	•	Kiểm tra lỗi định dạng.
+	•	Sắp xếp tài liệu trên Google Drive.
+Ngày 7
+	•	Hoàn thiện báo cáo.
+	•	Tổng hợp minh chứng cá nhân.
+
+IV. Hiệu quả của các công cụ đối với công việc cá nhân
+Trello
+Giúp tôi quản lý công việc rõ ràng và chủ động hơn trong việc hoàn thành nhiệm vụ đúng hạn.
+Google Docs
+Tăng hiệu quả cộng tác do nhiều thành viên có thể chỉnh sửa đồng thời.
+Google Drive
+Giúp lưu trữ tài liệu tập trung và dễ tìm kiếm.
+Discord
+Tạo môi trường trao đổi nhanh chóng, thuận tiện khi làm việc nhóm từ xa.
+
+V. Khó khăn và cách giải quyết
+Khó khăn 1: Trùng lặp nội dung
+Một số thành viên chỉnh sửa cùng một phần khiến nội dung bị trùng.
+Giải pháp:
+	•	Phân chia rõ phạm vi phụ trách.
+	•	Sử dụng tính năng bình luận trên Google Docs.
+Khó khăn 2: Chậm phản hồi
+Một số thành viên không thường xuyên kiểm tra tin nhắn.
+Giải pháp:
+	•	Thống nhất thời gian trao đổi.
+	•	Gắn thẻ trực tiếp thành viên cần phản hồi.
+Khó khăn 3: Quản lý nhiều tệp
+Số lượng tài liệu lớn gây khó khăn khi tìm kiếm.
+Giải pháp:
+	•	Đặt tên tệp thống nhất.
+	•	Tạo thư mục riêng cho từng nội dung.
+
+VI. Kết luận
+Qua quá trình thực hiện dự án, tôi đã sử dụng hiệu quả các công cụ Trello, Google Docs, Google Drive và Discord để quản lý công việc cá nhân và phối hợp với nhóm. Những công cụ này giúp nâng cao năng suất làm việc, tăng tính minh bạch trong phân công nhiệm vụ và hỗ trợ cộng tác trực tuyến hiệu quả. Đồng thời, tôi cũng rèn luyện được kỹ năng giao tiếp, quản lý thời gian và làm việc nhóm trong môi trường số.
+

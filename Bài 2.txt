@@ -1,0 +1,48 @@
+I. Chủ đề nghiên cứu
+Tác động của trí tuệ nhân tạo (AI) đối với việc học ngoại ngữ của sinh viên đại học.
+Lý do chọn đề tài
+Trong bối cảnh chuyển đổi số hiện nay, trí tuệ nhân tạo đang được ứng dụng rộng rãi trong giáo dục, đặc biệt trong việc học ngoại ngữ. Là sinh viên, em nhận thấy AI không chỉ hỗ trợ tra cứu, luyện phát âm, dịch thuật mà còn cá nhân hóa quá trình học tập. Vì vậy, việc tìm hiểu tác động của AI đối với hiệu quả học ngoại ngữ là một chủ đề thiết thực, phù hợp với ngành học và có giá trị ứng dụng cao.
+Phạm vi tìm kiếm Thời gian xuất bản: 2020–2025 Ngôn ngữ: Tiếng Anh, tiếng Việt Đối tượng: Sinh viên đại học Từ khóa tìm kiếm: Artificial Intelligence in language learning AI in higher education Chatbot for language learning Digital learning and university students
+II. Quá trình tìm kiếm thông tin
+Em đã tìm kiếm thông tin từ 4 nhóm nguồn theo yêu cầu:
+Nguồn	Công cụ sử dụng
+Cơ sở dữ liệu học thuật	Google Scholar, Elicit
+Tạp chí khoa học	Elsevier, Springer
+Sách chuyên khảo	Google Books, thư viện trường
+Nguồn mở internet	UNESCO, WHO, Education journals
+III. Bảng tổng hợp nguồn thông tin và đánh giá độ tin cậy
+STT	Tài liệu	Loại nguồn	Đánh giá độ tin cậy	Xếp hạng
+1	Holmes, B. (2022) Artificial Intelligence in Education	Sách	Tác giả uy tín, NXB Oxford, cập nhật mới	Rất cao
+2	Zawacki-Richter et al. (2021)	Bài báo khoa học	Scopus, trích dẫn cao	Rất cao
+3	Hwang & Tu (2021)	Bài báo khoa học	Phương pháp rõ ràng, peer-reviewed	Rất cao
+4	Chen et al. (2022)	Bài báo khoa học	Dữ liệu lớn, nhiều trích dẫn	Cao
+5	Kim & Lee (2023)	Bài báo khoa học	Mẫu nghiên cứu rõ ràng	Cao
+6	UNESCO Report (2024)	Báo cáo	Tổ chức quốc tế uy tín	Rất cao
+7	OECD Education Report (2023)	Báo cáo	Cập nhật mới	Rất cao
+8	Wang (2022)	Bài báo khoa học	Phân tích thực nghiệm	Cao
+9	Google Education Research (2024)	Nguồn mở	Có số liệu thực tế	Khá cao
+10	Vietnamese Journal of Education (2023)	Tạp chí	Phù hợp bối cảnh Việt Nam	Cao
+IV. Đánh giá độ tin cậy của các nguồn
+Để đánh giá, em sử dụng 5 tiêu chí:
+1. Tác giả (Author)
+Các tài liệu đều được viết bởi giáo sư, nhà nghiên cứu hoặc tổ chức giáo dục quốc tế có chuyên môn trong lĩnh vực AI và giáo dục.
+2. Cơ quan xuất bản (Publisher)
+Nguồn đến từ các nhà xuất bản uy tín như:
+Elsevier Springer Oxford University Press UNESCO OECD
+=> Đảm bảo độ tin cậy cao.
+3. Phương pháp nghiên cứu (Methodology)
+Các bài báo khoa học đều mô tả rõ:
+Thiết kế nghiên cứu Đối tượng khảo sát Phương pháp thu thập dữ liệu Phân tích thống kê
+=> Có tính khoa học và minh bạch.
+4. Trích dẫn (Citation)
+Hầu hết các bài báo được trích dẫn từ 50–500 lần trên Google Scholar, cho thấy mức độ ảnh hưởng cao.
+5. Tính cập nhật (Currency)
+Các nguồn chủ yếu được xuất bản trong giai đoạn 2020–2025, phù hợp với sự phát triển nhanh của công nghệ AI.
+V. Nhận xét tổng hợp
+Qua quá trình tìm kiếm, em nhận thấy:
+Ưu điểm Có nhiều tài liệu chất lượng cao. Chủ đề đang được quan tâm rộng rãi. Dễ tiếp cận thông qua các cơ sở dữ liệu học thuật
+Khó khăn Nhiều bài báo yêu cầu trả phí. Một số nghiên cứu sử dụng thuật ngữ chuyên ngành khó hiểu. Cần nhiều thời gian để lọc tài liệu phù hợp. Bài học rút ra
+Quá trình tìm kiếm và đánh giá nguồn thông tin giúp em nâng cao kỹ năng:
+Xác định từ khóa. Sàng lọc tài liệu. Đánh giá độ tin cậy. Trích dẫn học thuật.
+VI. Kết luận
+Qua bài tập này, em nhận thấy việc tìm kiếm và đánh giá nguồn thông tin học thuật là một kỹ năng rất quan trọng đối với sinh viên trong thời đại số. Khi biết cách lựa chọn nguồn tin đáng tin cậy, người học không chỉ nâng cao chất lượng học tập mà còn phát triển tư duy phản biện, khả năng nghiên cứu và làm việc khoa học trong tương lai.

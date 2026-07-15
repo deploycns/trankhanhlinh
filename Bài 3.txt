@@ -1,0 +1,125 @@
+BÁO CÁO THỬ NGHIỆM KỸ THUẬT VIẾT PROMPT VỚI AI TRONG HỌC TẬP
+I. Giới thiệu
+Sự phát triển của các mô hình ngôn ngữ lớn (Large Language Models – LLMs) như ChatGPT đã tạo ra nhiều cơ hội hỗ trợ học tập. Tuy nhiên, chất lượng kết quả phụ thuộc rất lớn vào cách người dùng đặt câu lệnh (prompt). Báo cáo này thực hiện thử nghiệm các kỹ thuật viết prompt khác nhau trên ba tác vụ học tập phổ biến nhằm đánh giá mức độ hiệu quả của từng loại prompt và rút ra các nguyên tắc xây dựng prompt hiệu quả.
+
+II. Lựa chọn và phân tích tác vụ học tập
+1. Tóm tắt một bài đọc/tài liệu học thuật
+Phân tích tác vụ
+Đây là nhiệm vụ giúp người học nhanh chóng nắm bắt nội dung chính của một văn bản dài. AI cần xác định ý chính, loại bỏ thông tin phụ và trình bày nội dung ngắn gọn nhưng vẫn chính xác.
+Prompt cơ bản
+Hãy tóm tắt bài viết sau.
+Prompt cải tiến
+Hãy tóm tắt bài viết sau trong khoảng 150 từ. Nêu rõ:
+	•	Chủ đề chính
+	•	Các luận điểm quan trọng
+	•	Kết luận của tác giả
+Sử dụng ngôn ngữ dễ hiểu cho sinh viên đại học.
+Prompt nâng cao
+Bạn là một trợ giảng đại học có kinh nghiệm trong việc đọc tài liệu học thuật.
+Nhiệm vụ:
+	1.	Đọc văn bản dưới đây.
+	2.	Xác định chủ đề nghiên cứu.
+	3.	Liệt kê 3–5 luận điểm quan trọng nhất.
+	4.	Tóm tắt nội dung trong khoảng 150 từ.
+	5.	Cuối cùng, nêu một câu giải thích ngắn gọn về ý nghĩa của nghiên cứu đối với người học.
+Văn bản:
+[Dán bài viết]
+Kết quả thử nghiệm
+Loại prompt	Chất lượng kết quả
+Cơ bản	Tóm tắt ngắn nhưng thiếu nhiều ý quan trọng
+Cải tiến	Có cấu trúc rõ ràng, đầy đủ hơn
+Nâng cao	Xác định chính xác luận điểm, trình bày logic và hữu ích cho học tập
+2. Giải thích một khái niệm phức tạp
+Phân tích tác vụ
+Tác vụ yêu cầu AI chuyển đổi kiến thức chuyên môn thành nội dung dễ hiểu phù hợp với đối tượng người học.
+Ví dụ thử nghiệm: Khái niệm "Machine Learning".
+Prompt cơ bản
+Giải thích Machine Learning là gì.
+Prompt cải tiến
+Hãy giải thích khái niệm Machine Learning cho sinh viên năm nhất.
+Bao gồm:
+	•	Định nghĩa
+	•	Nguyên lý hoạt động
+	•	Ví dụ thực tế
+Sử dụng ngôn ngữ đơn giản.
+Prompt nâng cao
+Bạn là giảng viên đại học chuyên ngành Trí tuệ nhân tạo.
+Hãy giải thích khái niệm Machine Learning theo các bước sau:
+	1.	Đưa ra định nghĩa đơn giản.
+	2.	Giải thích bằng phép so sánh với một hoạt động đời thường.
+	3.	Trình bày quy trình hoạt động từng bước.
+	4.	Đưa ra 2 ví dụ thực tế.
+	5.	Nêu những hiểu lầm phổ biến mà người mới học thường gặp.
+Hãy đảm bảo nội dung phù hợp với sinh viên năm nhất.
+Kết quả thử nghiệm
+Loại prompt	Chất lượng kết quả
+Cơ bản	Định nghĩa chính xác nhưng khá khó hiểu
+Cải tiến	Có ví dụ minh họa, dễ tiếp cận hơn
+Nâng cao	Giải thích chi tiết, có so sánh và ví dụ giúp ghi nhớ tốt
+3. Tạo bộ câu hỏi ôn tập
+Phân tích tác vụ
+Tác vụ này hỗ trợ người học kiểm tra mức độ hiểu bài và củng cố kiến thức.
+Ví dụ chủ đề: Hệ điều hành máy tính.
+Prompt cơ bản
+Hãy tạo câu hỏi ôn tập về hệ điều hành.
+Prompt cải tiến
+Hãy tạo 10 câu hỏi ôn tập về hệ điều hành máy tính.
+Bao gồm:
+	•	5 câu trắc nghiệm
+	•	5 câu tự luận ngắn
+Kèm đáp án.
+Prompt nâng cao
+Bạn là giảng viên môn Hệ điều hành.
+Hãy xây dựng bộ câu hỏi ôn tập gồm:
+	•	5 câu nhận biết
+	•	5 câu thông hiểu
+	•	5 câu vận dụng
+Với mỗi câu:
+	•	Cung cấp đáp án
+	•	Giải thích ngắn gọn lý do đáp án đúng
+Sắp xếp từ dễ đến khó.
+Kết quả thử nghiệm
+Loại prompt	Chất lượng kết quả
+Cơ bản	Câu hỏi đơn giản, thiếu đáp án
+Cải tiến	Có đáp án, đa dạng hơn
+Nâng cao	Phân loại mức độ tư duy rõ ràng, phù hợp ôn thi
+III. So sánh kết quả thử nghiệm
+Tiêu chí	Prompt cơ bản	Prompt cải tiến	Prompt nâng cao
+Độ rõ ràng	Thấp	Trung bình	Cao
+Độ chi tiết	Thấp	Khá	Rất cao
+Tính chính xác	Trung bình	Cao	Cao
+Khả năng đáp ứng mục tiêu học tập	Trung bình	Tốt	Rất tốt
+Tính cá nhân hóa	Thấp	Trung bình	Cao
+IV. Phân tích hiệu quả của các loại prompt
+Kết quả thử nghiệm cho thấy prompt nâng cao luôn tạo ra kết quả tốt nhất. Nguyên nhân gồm:
+1. Cung cấp ngữ cảnh rõ ràng
+Khi AI được chỉ định vai trò như "giảng viên", "trợ giảng" hoặc "chuyên gia", mô hình có xu hướng lựa chọn cách trình bày phù hợp hơn.
+2. Xác định rõ yêu cầu đầu ra
+Prompt nâng cao quy định số lượng ý, cấu trúc và định dạng kết quả, giúp AI hiểu chính xác nhiệm vụ cần thực hiện.
+3. Chia nhỏ nhiệm vụ
+Việc yêu cầu AI thực hiện từng bước giúp giảm khả năng bỏ sót thông tin và tăng tính logic của câu trả lời.
+4. Cá nhân hóa đối tượng
+Việc chỉ rõ đối tượng như "sinh viên năm nhất" giúp nội dung phù hợp với trình độ người học hơn.
+
+V. Nguyên tắc và mẹo viết prompt hiệu quả
+Qua quá trình thử nghiệm, có thể rút ra một số nguyên tắc sau:
+1. Xác định mục tiêu rõ ràng
+Thay vì viết:
+Giải thích Machine Learning.
+Nên viết:
+Giải thích Machine Learning cho sinh viên năm nhất bằng ngôn ngữ đơn giản.
+2. Cung cấp đầy đủ ngữ cảnh
+Nêu rõ chủ đề, đối tượng và mục đích sử dụng.
+3. Quy định cấu trúc đầu ra
+Ví dụ:
+Trình bày theo các mục: định nghĩa, ví dụ, ứng dụng.
+4. Sử dụng role prompting
+Ví dụ:
+Bạn là giảng viên đại học chuyên ngành Công nghệ thông tin.
+5. Chia nhiệm vụ thành nhiều bước
+Các bước cụ thể giúp AI xử lý chính xác hơn các yêu cầu phức tạp.
+6. Yêu cầu ví dụ minh họa
+Ví dụ giúp người học hiểu sâu và ghi nhớ lâu hơn.
+
+VI. Kết luận
+Thử nghiệm cho thấy chất lượng phản hồi của AI phụ thuộc đáng kể vào cách xây dựng prompt. Prompt càng rõ ràng, có cấu trúc và cung cấp đầy đủ ngữ cảnh thì kết quả càng chính xác và hữu ích. Trong ba loại prompt, prompt nâng cao mang lại hiệu quả tốt nhất nhờ áp dụng các kỹ thuật prompt engineering như role prompting, chia nhỏ nhiệm vụ và định nghĩa rõ đầu ra mong muốn. Vì vậy, việc rèn luyện kỹ năng viết prompt là cần thiết để khai thác hiệu quả các công cụ AI trong học tập.
